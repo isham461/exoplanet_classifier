@@ -1,0 +1,15 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+.vscode/
+
+# Raw datasets & serialized model binaries
+cumulative.csv
+*.joblib
+*.pkl
